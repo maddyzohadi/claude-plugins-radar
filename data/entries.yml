@@ -107,6 +107,11 @@ categories:
         description: "Design-intelligence plugin that layers opinionated UI/UX guidance on top of Claude's output."
         install: "plugin: nextlevelbuilder/ui-ux-pro-max-skill"
         tags: [design, uiux]
+      - name: "Venturine"
+        repo: "maddyzohadi/venturine"
+        description: "Startup idea validation: 12 skills, 6 agents. Evidence-level labels; re-runnable Python calculator."
+        install: "plugin: maddyzohadi/venturine"
+        tags: [startup, validation]
 
   - id: memory
     title: "Memory & Context"
